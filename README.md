@@ -1,3 +1,26 @@
+# Overview
+Playstats web is the natural successor to my college Playstats project. It's a web dashboard that breaks down and analyzes the trends in Steam's top 100 games.
+The architecture it follows is:
+Steam Web API
+      │
+      ▼
+Python ETL Script
+(schedule every hour/day)
+      │
+      ▼
+PostgreSQL Database
+      │
+      ▼
+FastAPI REST API
+      │
+      ▼
+Next.js Dashboard
+      │
+      ▼
+Vercel
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
