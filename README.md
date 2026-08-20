@@ -33,6 +33,10 @@ Next.js using TypeScript and TailwindCSS will handle the frontend UI.
 
 I will be learning about Recharts and Apache ECharts for the chart visualizations.
 
+## Authentication
+
+Using Supabase for authentication to allow users to save information they find useful.
+
 
 
 
