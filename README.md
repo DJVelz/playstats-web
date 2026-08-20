@@ -19,6 +19,16 @@ Next.js Dashboard
       ▼
 Vercel
 
+## Backend
+
+Python is the backbone of this project. It calls Steam's API, cleans the data, and takes care of calculating and detecting the trends. The planned libraries are pandas, requests, numpy, SQLAlchemy, psycopg,  and scikit-learn.
+
+I will move from the previous csv storage system to using PostgreSQL to expand on the program's abilities.
+
+And FastAPI to talk to the database.
+
+
+
 
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
