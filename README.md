@@ -27,6 +27,12 @@ I will move from the previous csv storage system to using PostgreSQL to expand o
 
 And FastAPI to talk to the database.
 
+## Frontend
+
+Next.js using TypeScript and TailwindCSS will handle the frontend UI.
+
+I will be learning about Recharts and Apache ECharts for the chart visualizations.
+
 
 
 
